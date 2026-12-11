@@ -54,14 +54,15 @@ body {
 .inner { position: relative; max-width: 960px; width: 100%; }
 
 /* Each part fades in one after another */
-.logo, .badge, h1, .tagline, .features, footer {
+.logo, .badge, h1, .tagline, .video, .features, footer {
   animation: fade-up 0.6s var(--ease) both;
 }
 .badge { animation-delay: 0.05s; }
 h1 { animation-delay: 0.1s; }
 .tagline { animation-delay: 0.15s; }
-.features { animation-delay: 0.2s; }
-footer { animation-delay: 0.25s; }
+.video { animation-delay: 0.2s; }
+.features { animation-delay: 0.25s; }
+footer { animation-delay: 0.3s; }
 
 /* Logo cropped to the keys and name; its dark background blends into the page */
 .logo {
@@ -124,6 +125,25 @@ h1 {
   margin: 0 auto;
 }
 .tagline strong { color: #fff; }
+
+/* Intro video between the tagline and the three boxes */
+.video {
+  max-width: 820px;
+  margin: 2.5rem auto 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(30, 200, 240, 0.08);
+  background: #000;
+}
+
+.video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
 
 .features {
   display: grid;

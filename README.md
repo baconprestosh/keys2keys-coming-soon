@@ -8,6 +8,8 @@ HTML page with no build step, hosted for free on **GitHub Pages** from the `mast
 | `index.html` | The page's text and layout. |
 | `style.css` | The page's colors, fonts and animations (same colors as the app). |
 | `logo.jpg` | Smaller copy of the K2K logo from the frontend app. |
+| `keys2keys-video.mp4` | Intro video, a 720p copy of `Advertisement/Keys2Keys Video.mp4` on iCloud Drive (made smaller with macOS `avconvert -p PresetAppleM4V720pHD`). |
+| `video-poster.jpg` | Still from the video, shown before it plays. |
 | `favicon.ico` | Browser tab icon. |
 | `404.html` | Sends any unknown address back to the home page. |
 | `CNAME` | Tells GitHub Pages to serve the site at `www.keys2keys.net`. Don't delete it. |
