@@ -3,63 +3,253 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Keys2Keys | Coming Soon</title>
-  <meta name="description" content="Keys2Keys: body shop scheduling that keeps moving. Coming soon." />
+  <title>Keys2Keys — Collision Repair Visual Dispatch &amp; Scheduling Software</title>
+  <meta name="description" content="Keys2Keys is visual dispatch and bay capacity scheduling software for collision repair centers, operated by JVP Systems, LLC (Allentown, PA). $50 per location per month with a 15-day free trial." />
+  <meta name="author" content="JVP Systems, LLC" />
   <meta name="theme-color" content="#071330" />
-  <link rel="icon" href="favicon.ico" />
+  <link rel="icon" href="/favicon.ico" />
   <link rel="canonical" href="https://www.keys2keys.net/" />
 
   <!-- How the page looks when the link is shared -->
-  <meta property="og:title" content="Keys2Keys | Coming Soon" />
-  <meta property="og:description" content="Body shop scheduling that keeps moving. Plan every job, every tech and every pickup in one place." />
+  <meta property="og:title" content="Keys2Keys — Collision Repair Visual Dispatch &amp; Scheduling Software" />
+  <meta property="og:description" content="Schedule every job, balance technician hours and cut keys-to-keys cycle time. A product of JVP Systems, LLC." />
   <meta property="og:image" content="https://www.keys2keys.net/logo.jpg" />
   <meta property="og:url" content="https://www.keys2keys.net/" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Keys2Keys" />
+
+  <!-- Tells search engines (and reviewers' tools) which company owns and operates the site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "JVP Systems, LLC",
+    "url": "https://www.keys2keys.net/",
+    "logo": "https://www.keys2keys.net/logo.jpg",
+    "email": "info@keys2keys.net",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Allentown",
+      "addressRegion": "PA",
+      "addressCountry": "US"
+    },
+    "brand": { "@type": "Brand", "name": "Keys2Keys" },
+    "contactPoint": [
+      { "@type": "ContactPoint", "contactType": "sales", "email": "info@keys2keys.net" },
+      { "@type": "ContactPoint", "contactType": "customer support", "email": "support@keys2keys.net" }
+    ]
+  }
+  </script>
 
   <!-- Same fonts as the app: Inter for text, Exo 2 for headings -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,700;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-  <main class="page">
-    <div class="inner">
-      <img class="logo" src="logo.jpg" alt="Keys2Keys" />
-      <span class="badge">Coming soon</span>
-      <h1>We're almost ready to roll.</h1>
-      <p class="tagline">
-        <strong>Body shop scheduling that keeps moving.</strong> Plan every job, every tech
-        and every pickup in one place.
-      </p>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-      <!-- Intro video. Plays only when the visitor presses play (it has a voiceover);
-           preload="metadata" loads just its length and size up front, not the whole video. -->
-      <div class="video">
-        <video src="keys2keys-video.mp4" poster="video-poster.jpg" controls playsinline
-               preload="metadata" aria-label="Keys2Keys introduction video">
-          Your browser can't play this video.
-        </video>
+  <!-- HEADER: the same on every page (index.html, privacy/index.html, terms/index.html) -->
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Keys2Keys home">
+      <img class="brand-icon" src="/key.svg" alt="" width="20" height="20" />
+      <span><span class="brand-keys">Keys</span><span class="brand-two">2</span><span class="brand-keys-end">Keys</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How It Works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#contact">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="inner">
+        <img class="logo" src="/logo.jpg" alt="Keys2Keys" />
+        <span class="badge">For collision repair centers</span>
+        <h1>Visual dispatch &amp; scheduling for collision repair</h1>
+        <p class="tagline">
+          <strong>See every job, every technician and every paint booth on one live timeline.</strong>
+          Keys2Keys books repair, paint and reassembly around each tech's real working hours and
+          your bay and booth capacity, so your shop keeps moving from keys in to keys out.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-accent" href="/#pricing">Start 15-Day Free Trial</a>
+          <a class="btn btn-ghost" href="mailto:info@keys2keys.net?subject=Keys2Keys%20demo%20request">Request a Demo</a>
+        </div>
+
+        <!-- Intro video. Plays only when the visitor presses play (it has a voiceover);
+             preload="metadata" loads just its length and size up front, not the whole video. -->
+        <div class="video">
+          <video src="/keys2keys-video.mp4" poster="/video-poster.jpg" controls playsinline
+                 preload="metadata" aria-label="Keys2Keys introduction video">
+            Your browser can't play this video.
+          </video>
+        </div>
       </div>
-
-      <div class="features">
-        <div class="feature">
-          <h2><span>01</span>Schedule every phase</h2>
-          <p>Assign repair, paint and reassembly to your techs and see each job on one timeline.</p>
-        </div>
-        <div class="feature">
-          <h2><span>02</span>Stay on time</h2>
-          <p>Get asked before each phase is due, and push the schedule back in a couple of clicks.</p>
-        </div>
-        <div class="feature">
-          <h2><span>03</span>Know what's ready</h2>
-          <p>See what finishes today and tomorrow, and which vehicles are ready for pickup.</p>
+    </section>
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="inner">
+        <p class="eyebrow">Features</p>
+        <h2>Everything your dispatcher needs on one screen</h2>
+        <p class="section-intro">
+          Keys2Keys replaces the whiteboard and the spreadsheet with a schedule that updates itself
+          when work runs long, a tech is out or a booth goes down.
+        </p>
+        <div class="cards cards-4">
+          <article class="card">
+            <h3><span>01</span>Visual Timeline &amp; Bay Scheduling</h3>
+            <p>
+              Every technician's work on one timeline, split into repair, paint and reassembly.
+              Paint is only booked while a booth is free, and booth downtime or tech time off
+              shows exactly which jobs it affects. Drag a job to rebook it and preview what moves
+              before you save.
+            </p>
+          </article>
+          <article class="card">
+            <h3><span>02</span>Technician Utilization &amp; Gap Detection</h3>
+            <p>
+              See each tech's booked hours against the hours they want each week, and how many
+              are still open. Hover a gap on the timeline to see the free working hours there and
+              how big a job will fit. When you assign a job, Keys2Keys suggests the techs who can
+              finish it soonest.
+            </p>
+          </article>
+          <article class="card">
+            <h3><span>03</span>Cycle-Time Tracking</h3>
+            <p>
+              Each vehicle is tracked from its Date In through every phase to pickup, with
+              expected start, paint, reassembly and completion dates worked out from labor hours
+              and each tech's schedule. See which vehicles finish each department today and
+              tomorrow.
+            </p>
+          </article>
+          <article class="card">
+            <h3><span>04</span>Real-Time Job Status</h3>
+            <p>
+              Every job shows where it stands: Unassigned, In progress, Ready for pickup or Picked
+              up. Before each phase is due, Keys2Keys asks whether the vehicle is on time. If it
+              isn't, add time in a couple of clicks and see every job that moves.
+            </p>
+          </article>
         </div>
       </div>
+    </section>
 
-      <footer>&copy; <span id="year">2026</span> Keys2Keys</footer>
-    </div>
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="inner">
+        <p class="eyebrow">How It Works</p>
+        <h2>Three steps from keys in to keys out</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-number">1</span>
+            <h3>Schedule the job</h3>
+            <p>
+              Enter the repair order with its repair, paint and reassembly hours. Add your techs'
+              weekly hours and your paint booths once, and Keys2Keys schedules against your shop's
+              real capacity.
+            </p>
+          </li>
+          <li class="step">
+            <span class="step-number">2</span>
+            <h3>Balance technician hours</h3>
+            <p>
+              Assign each phase to the techs Keys2Keys suggests, or pick your own. Tech Hours and
+              the gaps on the timeline show who is overloaded and who has room, so nobody waits for
+              work and no job waits for a tech.
+            </p>
+          </li>
+          <li class="step">
+            <span class="step-number">3</span>
+            <h3>Cut keys-to-keys cycle time</h3>
+            <p>
+              Answer on-time checks as phases finish, push delays through the schedule straight
+              away, and mark vehicles ready for pickup. Your whole team works from the same
+              up-to-date plan all day.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <!-- PRICING (matches the app's Billing page: $50/month per location, 15-day free trial) -->
+    <section id="pricing" class="section">
+      <div class="inner">
+        <p class="eyebrow">Pricing</p>
+        <h2>One simple plan</h2>
+        <p class="section-intro">Every feature, for every user in your shop. No setup fees and no long-term contract.</p>
+        <div class="price-card">
+          <h3>Keys2Keys Shop Plan</h3>
+          <p class="price"><span class="price-amount">$50</span> per shop location, per month</p>
+          <p class="price-trial">Starts with a <strong>15-day free trial</strong></p>
+          <ul class="price-list">
+            <li>Visual timeline for every technician and paint booth</li>
+            <li>Suggested tech assignments and weekly Tech Hours</li>
+            <li>Cycle-time tracking and on-time checks</li>
+            <li>Unlimited jobs and users at each location</li>
+            <li>Email support from our team</li>
+          </ul>
+          <a class="btn btn-accent" href="mailto:info@keys2keys.net?subject=Keys2Keys%2015-day%20free%20trial">Start 15-Day Free Trial</a>
+          <p class="price-notes">
+            Keys2Keys is currently invite-only: email us and we'll send your shop an invite code.
+            A card is entered when the trial starts and is first charged when the 15 days end;
+            cancel before then and you pay nothing. After the trial the plan renews monthly and
+            you can cancel at any time. Payments are processed securely by Stripe. Prices are in
+            U.S. dollars and don't include any applicable sales tax.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="inner">
+        <p class="eyebrow">About &amp; Contact</p>
+        <h2>Built for collision repair by JVP Systems, LLC</h2>
+        <p class="section-intro">
+          Keys2Keys is developed and operated by <strong>JVP Systems, LLC</strong>, a software
+          company based in Allentown, Pennsylvania. We build Keys2Keys to help collision repair
+          centers schedule smarter and get vehicles back to their owners sooner.
+        </p>
+        <div class="cards cards-3">
+          <div class="card contact-card">
+            <h3>Sales &amp; general questions</h3>
+            <p><a href="mailto:info@keys2keys.net">info@keys2keys.net</a></p>
+            <p class="muted">Demos, free trials, pricing and invite codes.</p>
+          </div>
+          <div class="card contact-card">
+            <h3>Customer support</h3>
+            <p><a href="mailto:support@keys2keys.net">support@keys2keys.net</a></p>
+            <p class="muted">Help with your account, billing or schedule.</p>
+          </div>
+          <div class="card contact-card">
+            <h3>Company</h3>
+            <p><strong>JVP Systems, LLC</strong></p>
+            <p class="muted">Allentown, PA, United States</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+  <!-- FOOTER: the same on every page -->
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How It Works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#contact">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+    </nav>
+    <p class="footer-legal">&copy; 2026 JVP Systems, LLC. All rights reserved. Keys2Keys is a product operated by JVP Systems, LLC (Allentown, PA).</p>
+    <p class="footer-contact"><a href="mailto:info@keys2keys.net">info@keys2keys.net</a> &middot; <a href="mailto:support@keys2keys.net">support@keys2keys.net</a></p>
+  </footer>
 </body>
 </html>
