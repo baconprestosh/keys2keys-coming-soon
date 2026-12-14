@@ -23,11 +23,11 @@ footer wording, change it in all three.
 | `index.html`, `privacy/index.html`, `terms/index.html` | The pages (see above). |
 | `style.css` | Colors, fonts and layout for every page (same colors as the app). |
 | `key.svg` | The key icon next to "Keys2Keys" in the header (same as the app's tab icon). |
+| `favicon.svg`, `favicon.ico`, `logo192.png` | Browser tab icon (and iPhone/iPad home-screen icon): the cyan key. Copies of the same files in the app's `public/` folder; if the app's icon changes, copy them over again. |
 | `scripts/update-privacy-policy.py` | Copies the Privacy Policy into `privacy/index.html` (see below). |
 | `logo.jpg` | Smaller copy of the K2K logo from the frontend app. |
 | `keys2keys-video.mp4` | Intro video, a 720p copy of `Advertisement/Keys2Keys Video.mp4` on iCloud Drive (made smaller with macOS `avconvert -p PresetAppleM4V720pHD`). |
 | `video-poster.jpg` | Still from the video, shown before it plays. |
-| `favicon.ico` | Browser tab icon. |
 | `404.html` | Sends any unknown address back to the home page. |
 | `CNAME` | Tells GitHub Pages to serve the site at `www.keys2keys.net`. Don't delete it. |
 
