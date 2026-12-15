@@ -18,7 +18,7 @@ check needs. Keep that wording when changing the pages.
 The header and footer are copied into each of the three pages. If you change a link or the
 footer wording, change it in all three.
 
-**System status:** the footer of every page, and the Customer support card on the home page,
+**System Status:** the footer of every page, and the Customer support card on the home page,
 link to the public status page https://stats.uptimerobot.com/DZrr9n8JMk (UptimeRobot, free
 plan). It shows "Keys2Keys Application", "Keys2Keys Scheduling Service" and "keys2keys.net
 website", never the beta site. The live app (app.keys2keys.net) links to the same page. If
