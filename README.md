@@ -18,6 +18,13 @@ check needs. Keep that wording when changing the pages.
 The header and footer are copied into each of the three pages. If you change a link or the
 footer wording, change it in all three.
 
+**System status:** the footer of every page, and the Customer support card on the home page,
+link to the public status page https://stats.uptimerobot.com/DZrr9n8JMk (UptimeRobot, free
+plan). It shows "Keys2Keys Application", "Keys2Keys Scheduling Service" and "keys2keys.net
+website", never the beta site. The live app (app.keys2keys.net) links to the same page. If
+the page ever gets its own address (e.g. `status.keys2keys.net`, a paid UptimeRobot plan),
+change the 4 links here and `REACT_APP_STATUS_PAGE_URL` on the PRD frontend.
+
 | File | What it is |
 |---|---|
 | `index.html`, `privacy/index.html`, `terms/index.html` | The pages (see above). |

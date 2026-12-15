@@ -297,6 +297,10 @@ h1 {
 .contact-card p + p { margin-top: 0.25rem; }
 .contact-card a { font-size: 1.05rem; font-weight: 600; word-break: break-all; }
 .contact-card strong { color: #fff; font-size: 1.05rem; }
+/* "Check our system status" note: a normal-size link that wraps between words, unlike the
+   email addresses above (which may break anywhere so long addresses fit) */
+.contact-card .status-note { margin-top: 0.6rem; }
+.contact-card .status-note a { font-size: inherit; font-weight: 600; word-break: normal; }
 .muted { color: var(--text-muted); }
 
 /* How It Works: three numbered steps */
